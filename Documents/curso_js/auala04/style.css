@@ -1,0 +1,18 @@
+body{
+    background-color: darksalmon;
+    color: aliceblue;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid black;
+
+
+}
+h1{
+    color: firebrick;
+
+}
+p{
+    color: aliceblue;
+}
