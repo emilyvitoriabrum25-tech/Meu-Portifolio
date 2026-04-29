@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Emily Vitória Brum</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            font-size: 11px;
+            line-height: 1.5;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 25mm 20mm 20mm;
+            color: #212121;
+            background: #fafafa;
+        }
+
+        .resume {
+            background: white;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            padding: 35px 30px;
+            min-height: 297mm;
+        }
+
+        /* HEADER */
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .name {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+            letter-spacing: -0.3px;
+        }
+
+        .professional-title {
+            font-size: 13px;
+            font-weight: 500;
+            color: #666;
+            margin-bottom: 18px;
+            line-height: 1.4;
+        }
+
+        .contact {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            font-size: 10.5px;
+            font-weight: 400;
+            color: #555;
+        }
+
+        .contact a {
+            color: #555;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            color: #333;
+            text-decoration: underline;
+        }
+
+        /* SECTIONS */
+        .section {
+            margin-bottom: 28px;
+        }
+
+        .section-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        /* SUMMARY */
+        .summary p {
+            font-size: 11px;
+            color: #444;
+            line-height: 1.65;
+            text-align: justify;
+            margin-bottom: 8px;
+        }
+
+        .summary p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* EDUCATION & EXPERIENCE */
+        .experience-item, .education-item {
+            margin-bottom: 22px;
+        }
+
+        .job-title {
+            font-size: 12px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 3px;
+        }
+
+        .company-period {
+            font-size: 10.5px;
+            color: #666;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .responsibilities {
+            list-style: none;
+            padding-left: 0;
+            font-size: 10.8px;
+            color: #454545;
+        }
+
+        .responsibilities li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 6px;
+        }
+
+        .responsibilities li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #666;
+            font-weight: 600;
+        }
+
+        /* SKILLS */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 8px 12px;
+        }
+
+        .skill {
+            font-size: 10.5px;
+            font-weight: 500;
+            color: #555;
+            padding: 5px 10px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            border-left: 3px solid #dee2e6;
+        }
+
+        /* EDUCATION */
+        .education-item .degree {
+            font-size: 12px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 4px;
+        }
+
+        .education-item .institution {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 6px;
+        }
+
+        /* PRINT */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                box-shadow: none;
+            }
+            .resume {
+                box-shadow: none;
+                padding: 20mm 15mm;
+                margin: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .contact {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            body {
+                padding: 15mm 10mm;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="resume">
+        <!-- HEADER -->
+        <div class="header">
+            <h1 class="name">Emily Vitória Brum</h1>
+            <div class="professional-title">
+                Estudante de Análise e Desenvolvimento de Sistemas | 
+                Desenvolvimento Web Front-end
+            </div>
+            <div class="contact">
+                <span>Rio de Janeiro – RJ</span>
+                <span>(21) 98320-2461</span>
+                <a href="mailto:emilyvitoriabrum25@gmail.com">emilyvitoriabrum25@gmail.com</a>
+                <a href="https://www.linkedin.com/in/emily-brum-ev" target="_blank">LinkedIn</a>
+                <a href="https://github.com/emilyvitoriabrum25-tech" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <!-- SUMMARY -->
+        <div class="section">
+            <h2 class="section-title">Resumo Profissional</h2>
+            <div class="summary">
+                <p>Analista de Monitoramento PSS Jr com experiência em data centers, atuando na detecção, análise e resolução de incidentes (SLA 99,9%). Vivência em suporte técnico, troubleshooting, análise de logs e gestão de chamados ITSM.</p>
+                <p>Cursando Análise e Desenvolvimento de Sistemas com foco em desenvolvimento web (HTML, CSS, JavaScript), Python, Git/GitHub e Linux. Busco oportunidades em infraestrutura, suporte técnico e front-end.</p>
+            </div>
+        </div>
+
+        <!-- FORMATION -->
+        <div class="section">
+            <h2 class="section-title">Formação Acadêmica</h2>
+            <div class="education-item">
+                <div class="degree">Análise e Desenvolvimento de Sistemas (ADS)</div>
+                <div class="institution">UNIASSELVI</div>
+                <div class="company-period">2025 – 2028 (em andamento)</div>
+            </div>
+            <div class="education-item">
+                <div class="degree">Técnico em Telecomunicações</div>
+                <div class="institution">C.E. Hebe Camargo</div>
+                <div class="company-period">2021 – 2023</div>
+            </div>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <div class="section">
+            <h2 class="section-title">Experiência Profissional</h2>
+            
+            <div class="experience-item">
+                <div class="job-title">Analista de Monitoramento PSS Júnior</div>
+                <div class="company-period">Omid — Rio de Janeiro, RJ | Set/2025 – Atual</div>
+                <ul class="responsibilities">
+                    <li>Monitoramento contínuo de sistemas e infraestrutura TI</li>
+                    <li>Análise de alertas, logs e resolução de incidentes</li>
+                    <li>Registro e gestão de chamados técnicos (SLA 99,9%)</li>
+                    <li>Suporte técnico a equipes internas</li>
+                    <li>Elaboração de relatórios de desempenho</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="job-title">Controlador de Acesso PSS</div>
+                <div class="company-period">ALLLIG — Rio de Janeiro, RJ (Temporário) | Mai/2024 – Jul/2024</div>
+                <ul class="responsibilities">
+                    <li>Suporte técnico helpdesk nível 1</li>
+                    <li>Monitoramento de sistemas CFTV</li>
+                    <li>Instalação e manutenção de equipamentos TI</li>
+                    <li>Gestão de chamados e rotinas administrativas</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section">
+            <h2 class="section-title">Habilidades Técnicas</h2>
+            <div class="skills">
+                <span class="skill">Monitoramento de Sistemas</span>
+                <span class="skill">Suporte Técnico (Helpdesk)</span>
+                <span class="skill">Análise de Logs e Incidentes</span>
+                <span class="skill">Gestão de Chamados (ITSM)</span>
+                <span class="skill">HTML5, CSS3, JavaScript</span>
+                <span class="skill">Python (básico)</span>
+                <span class="skill">Git/GitHub</span>
+                <span class="skill">Linux (em aprendizado)</span>
+                <span class="skill">CFTV e Segurança Eletrônica</span>
+                <span class="skill">Redes de Computadores</span>
+                <span class="skill">Inglês Básico (B1 em preparação)</span>
+            </div>
+        </div>
+
+        <!-- CERTIFICATIONS -->
+        <div class="section">
+            <h2 class="section-title">Certificações</h2>
+            <div class="summary" style="font-size: 10.5px;">
+                <strong>Desenvolvimento Web:</strong> HTML5/CSS3 (Curso em Vídeo), Git/GitHub, Lógica (Trybe)<br>
+                <strong>TI:</strong> Segurança em TI, Fundamentos de TI, Power BI (Fundação Bradesco)<br>
+                <strong>Infraestrutura:</strong> CFTV/Sistemas IP (Intelbras)<br>
+                <em>Cursos em andamento: Linux, Python, JavaScript, Redes</em>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
